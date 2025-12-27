@@ -119,9 +119,9 @@ This project is licensed under the MIT License.
 
 ## 🧑‍💻 **Author**
 
-- **[Mohamed Ibn Saad]**
-- GitHub: [Your GitHub Profile](https://github.com/your-profile)
-- LinkedIn: [Your LinkedIn Profile]([https://linkedin.com/in/ibnsa3d])
+- **[Mohamed Elhanafy]**
+- GitHub: [Your GitHub Profile](https://github.com/mohamedalielhanafy)
+- LinkedIn: [Your LinkedIn Profile](http://www.linkedin.com/in/elhanafy0)
 
 --- 
 
